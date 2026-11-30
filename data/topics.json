@@ -778,6 +778,17 @@
         "press": [
           "merkur_2026-10-09_schulwegplaene"
         ]
+      },
+      {
+        "date": "2026-10-05",
+        "type": "vote",
+        "title": "Brücke Geibitzstraße für Autos gesperrt",
+        "text": "Auf Antrag von Alexander Strobl sperrt der Bauausschuss die Holzbrücke über den Mühlbach mit Absperrpfosten (10:1).",
+        "sessionId": "bpu_20261005",
+        "voteId": "bpu_20261005_07",
+        "press": [
+          "merkur_2026-10-11_bruecke-geibitzstrasse"
+        ]
       }
     ],
     "field": "mobility",
@@ -2399,6 +2410,52 @@
         "text": "Einstimmig beschlossen, mit den Änderungen des Abends. Sechs Referate und zwei Beauftragte kommen hinein, ein Digitalisierungsreferent nicht (9:15). Der Verhaltenskodex wird vertagt.",
         "sessionId": "sr_20260727",
         "voteId": "sr_20260727_24"
+      },
+      {
+        "date": "2026-10-19",
+        "type": "vote",
+        "title": "Pauschalversteuerung gestrichen",
+        "text": "Einstimmig (22:0) streicht der Stadtrat § 3 Abs. 10 (Pauschalversteuerung) aus der Satzung zum Gemeindeverfassungsrecht.",
+        "sessionId": "sr_20261019",
+        "voteId": "sr_20261019_13"
+      }
+    ]
+  },
+  {
+    "id": "t38",
+    "title": "Einbeziehungssatzung „Niederambach Süd“",
+    "tags": [
+      "building"
+    ],
+    "image": null,
+    "summary": "Die Stadt bezieht eine Teilfläche des Flurstücks 1125 am Südrand von Niederambach in den Innenbereich ein, damit dort gebaut werden darf. Nach einer Zurückstellung im Juni 2026 leitete der Stadtrat das Verfahren im Juli ein und beschloss die Satzung am 19.10.2026; vor Abschluss sollte ein städtebaulicher Vertrag die Nutzung regeln.",
+    "field": "building",
+    "type": "gebiet",
+    "status": "abgeschlossen",
+    "history": [
+      {
+        "date": "2026-06-29",
+        "type": "vote",
+        "title": "Zurückgestellt",
+        "text": "Der Stadtrat stellt den Punkt einstimmig zurück (22:0).",
+        "sessionId": "sr_20260629",
+        "voteId": "sr_20260629_01"
+      },
+      {
+        "date": "2026-07-20",
+        "type": "vote",
+        "title": "Aufstellungsbeschluss",
+        "text": "Einstimmig (23:0) für eine Teilfläche des Flurstücks 1125, Gemarkung Niederambach; vor Abschluss soll ein städtebaulicher Vertrag die Nutzung regeln.",
+        "sessionId": "sr_20260720",
+        "voteId": "sr_20260720_02"
+      },
+      {
+        "date": "2026-10-19",
+        "type": "vote",
+        "title": "Satzungsbeschluss",
+        "text": "Nach der Abwägung von neun Stellungnahmen beschließt der Stadtrat die Satzung in der Fassung vom 19.10.2026 (22:0); sie tritt mit der Bekanntmachung in Kraft.",
+        "sessionId": "sr_20261019",
+        "voteId": "sr_20261019_12"
       }
     ]
   }
