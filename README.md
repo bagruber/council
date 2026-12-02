@@ -89,6 +89,7 @@ council/
 │   ├── build_data.py       # konsolidiertes bundle.json (optional)
 │   ├── stamp_assets.py     # Inhaltskennung an CSS-/JS-Pfade
 │   ├── hole-tokens.mjs     # Farbkanon aus bagruber/moosburg-design holen
+│   ├── seiten.mjs          # statische Seiten je Thema und Sitzung (im Deploy)
 │   └── crawl/              # Presserecherche
 ├── .claude/skills/         # Skill-Dokumentation für Pflege per LLM
 └── docs/CORE.md            # Walkthrough zur geteilten Vote-Logik
@@ -109,6 +110,22 @@ python -m http.server 8000
 
 App im Browser unter `http://localhost:8000/` öffnen. Kein Build-Step, keine
 Compile-Phase — Änderungen an JS/CSS/Daten sind nach Reload sichtbar.
+
+### Statische Seiten
+
+Neben der App gibt es je Thema und Sitzung eine Leseseite ohne JavaScript,
+damit Suchmaschinen, Linkvorschauen und Assistenten, die eine Seite abrufen
+statt sie auszuführen, mehr finden als eine leere Hülle. Sie entstehen im
+Deploy und sind nicht eingecheckt:
+
+```bash
+node scripts/seiten.mjs   # schreibt thema/, sitzung/ und sitemap.xml
+```
+
+Danach unter `http://localhost:8000/sitzung/` ansehen. Wie einzelne
+Ratsmitglieder gestimmt haben, steht dort nicht, Ergebnisse nur als Zahlen;
+Beschlusstexte stehen im Wortlaut. Warum, steht in
+[PLATTFORM.md](PLATTFORM.md).
 
 ## Daten pflegen
 

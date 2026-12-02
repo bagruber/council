@@ -1,0 +1,114 @@
+/* Statische Leseseiten aus scripts/seiten.mjs: je Thema und Sitzung eine,
+   dazu zwei Übersichten. Sie tragen die Klassen der App; hier steht nur, was
+   es dort nicht gibt oder ohne Tab-Leiste anders sein muss. */
+
+/* Keine Tab-Leiste, also kein Platz für sie. */
+.seite { padding-bottom: 0; }
+
+/* Der Titel nennt Gremium und Datum ausgeschrieben, nicht nur „1. Sitzung“
+   wie in der App, und braucht deshalb mehr Raum. */
+.seite .session-header h1 {
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.seite .session-time { flex-wrap: wrap; margin-top: 8px; }
+
+/* In der App ist die ganze Karte klickbar; hier trägt eine Zeile den Weg. */
+.ai-thema {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.875rem;
+  color: var(--primary);
+}
+
+/* Beschlüsse stehen in der Karte des Punkts, abgesetzt durch eine Haarlinie
+   statt einer zweiten Karte. */
+.beschluss {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.beschluss h4 { font-size: 0.95rem; line-height: 1.4; margin-bottom: 6px; }
+.beschluss .vote-text { margin-bottom: 10px; }
+
+/* Das Ergebnis in Zahlen mit Beschriftung; die Punkte wiederholen nur die
+   Farben der App. */
+.ergebnis {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  font-size: 0.875rem;
+  color: var(--text);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.ergebnis > span { display: inline-flex; align-items: center; gap: 6px; }
+.ergebnis .vote-result-tag { margin-left: 0; }
+.tl-entry .ergebnis { margin-top: 8px; font-size: 0.875rem; color: var(--text); }
+
+.ohne-namen {
+  margin-bottom: 10px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+.ohne-namen a { color: var(--primary); }
+
+.abschnitt { margin-top: 40px; }
+.seite .timeline { margin-top: 4px; }
+
+/* Register: Datum, Gremium, darunter was vorliegt. */
+.liste { list-style: none; border-top: 1px solid var(--border); }
+.liste a {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  column-gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  text-decoration: none;
+}
+.liste a:hover .liste-titel { color: var(--primary); text-decoration: underline; }
+.liste-datum { color: var(--text-muted); font-variant-numeric: lining-nums tabular-nums; }
+.liste-info { grid-column: 2; font-size: 0.875rem; color: var(--text-muted); }
+
+@media (max-width: 600px) {
+  .liste a { grid-template-columns: minmax(0, 1fr); }
+  .liste-info { grid-column: 1; }
+}
+
+.app-verweis {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.app-knopf {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: var(--radius-xl);
+  background: var(--primary);
+  color: var(--color-cream);
+  font-weight: 600;
+  text-decoration: none;
+}
+.app-knopf:hover { background: var(--primary-dark); }
+.app-knopf:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.app-verweis p {
+  max-width: 60ch;
+  margin-top: 12px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.seiten-fuss {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+.seiten-fuss a { color: inherit; }
+
+@media (max-width: 600px) {
+  .seiten-fuss { padding: 0 16px 32px; }
+}

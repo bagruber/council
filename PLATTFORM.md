@@ -61,6 +61,56 @@ Die App liegt auf moosburg.eu in einem Unterordner. Alle Verweise sind relativ
 (`fetch("data/topics.json")`, `src="js/app.js"`) — deshalb funktioniert sie
 dort ohne jede Anpassung. Ein führender Slash würde das brechen.
 
+## Statische Seiten für Suchmaschinen
+
+Die App routet über den Hash. Für Google, die Vorschau eines geteilten Links
+oder einen Abruf ohne JavaScript gibt es deshalb genau eine Adresse, einen
+Titel und eine leere Hülle. `scripts/seiten.mjs` erzeugt im Deploy zusätzlich
+je Thema und Sitzung eine Leseseite:
+
+| Adresse | Inhalt |
+|---|---|
+| `sitzung/2020-01-20-stadtrat/` | Stand der Niederschrift, Tagesordnung, Beschlusstexte, Ergebnisse als Zahlen |
+| `thema/hallenbad/` | Zusammenfassung, Stand, Chronik, Schlagworte, zugehörige Sitzungen |
+| `thema/`, `sitzung/` | Übersichten, verlinkt aus dem Fuß der App |
+| `sitemap.xml` | die App, beide Übersichten und jede Seite, ohne `<lastmod>` |
+
+- **Nicht eingecheckt.** Die Ordner stehen in der `.gitignore`, der Workflow
+  erzeugt sie vor dem Upload, und die Ausschlussliste lässt sie durch. GitHub
+  Pages hat sie deshalb nicht; die beiden Links im Fuß der App zeigen absolut
+  auf moosburg.eu. Lokal: `node scripts/seiten.mjs`, dann
+  `python -m http.server` und `/sitzung/` öffnen.
+- **Kein eigenes JavaScript**, nur die Zählung. Dieselben Stylesheets wie die
+  App mit derselben Kennung, dazu `css/seiten.css`.
+- **Adressen.** Sitzungen heißen nach Datum und Gremium, Themen nach ihrem
+  Titel. Ein neues Thema ändert keinen vorhandenen Namen, bei gleichem Titel
+  bekommt das spätere seine ID angehängt. Wird ein Thema umbenannt, ändert
+  sich aber seine Adresse, und die alte fällt weg; was dann mit dem Ordner auf
+  dem Server passiert, steht unter „Wenn ein Ordner aus dem Bestand fällt“.
+- **Kein Stimmverhalten.** Die Seiten sagen nicht, wie einzelne
+  Ratsmitglieder gestimmt haben oder wer fehlte; Ergebnisse stehen nur als
+  Zahlen. Ein Text von uns (Eintrag der Chronik, Zusammenfassung), der den
+  Nachnamen eines Mitglieds enthält, bleibt in der App; an seiner Stelle
+  steht ein Verweis dorthin. Der Grund: Eine Fundstelle bei Google zu „wie
+  hat Frau X abgestimmt“ wiegt für die Betroffenen schwerer als ein Profil in
+  der App, und Herkunft und Widerspruchsweg der Einzelstimmen sind noch offen.
+  Beschlusstexte stehen dagegen im Wortlaut, auch mit Namen („bestimmt Herrn X
+  zum Referenten“): Das ist amtlicher, öffentlicher Text und kein
+  Stimmverhalten (entschieden 02.12.2026). Ausgenommen sind die wenigen
+  Beschlusstexte, die unsere Kurzfassung sind und sagen, wer fehlte oder nicht
+  mitstimmte; sie bleiben in der App. Titel dürfen ebenfalls Namen
+  tragen, ein Antrag heißt nach dem, der ihn stellt.
+  `tests/seiten.test.mjs` prüft das bei jedem Deploy.
+- **Niederschrift steht aus oder blieb aus.** Fehlt sie, entscheidet die
+  Reihenfolge: Liegt aus demselben Gremium eine spätere vor, heißt es wie in
+  der App „Nichts veröffentlicht“. Sonst steht „Die Niederschrift ist noch
+  nicht eingearbeitet.“: Bei den jüngsten Sitzungen eines Gremiums lässt sich
+  noch nicht sagen, dass nichts veröffentlicht wird.
+- **Sitemap.** Gefunden wird sie über den Sitemap-Index des Portals
+  (`moosburg-eu`, `public/sitemap.xml`). Dort muss die Zeile für
+  `https://moosburg.eu/stadtrat/sitemap.xml` stehen; Stand 30.11.2026 fehlt sie
+  noch.
+
 ## Was die serverweite `.htaccess` vorgibt
 
 Auf moosburg.eu wirkt eine `.htaccess` aus dem Repo `moosburg-eu` auf alle
@@ -155,7 +205,8 @@ die sind der eigentliche Einstieg.
 Eingebunden: `<script src="/assets/zaehler.js" defer></script>` am Ende von
 `index.html`, dazu der Routenwechsel am Ende von `route()` in
 `js/routing.js`, weil diese App über den Hash routet und sonst nur der
-Einstieg in der Auswertung stünde.
+Einstieg in der Auswertung stünde. Die statischen Seiten binden dieselbe Datei
+ein; sie haben eigene Adressen und brauchen nichts weiter.
 
 Warum die Zählung ohne Einwilligungsbanner auskommt, warum deshalb hier
 niemals eine Sitzungs-ID in `sessionStorage` oder `localStorage` nachgerüstet

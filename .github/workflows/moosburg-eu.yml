@@ -39,6 +39,13 @@ jobs:
           if grep -q importmap index.html; then echo "Import Map noch in index.html"; exit 1; fi
           if grep -rqE '(from|import)\s*\(?\s*"\.\.?/[^"?]+\.js"' js; then echo "Import ohne Kennung"; exit 1; fi
 
+      - name: Statische Seiten erzeugen
+        # Je Thema und Sitzung eine Seite mit eigener Adresse, dazu Übersichten
+        # und sitemap.xml, damit Suchmaschinen und Linkvorschauen mehr sehen als
+        # die leere Hülle der App. Nicht eingecheckt, deshalb hier; der Upload
+        # unten nimmt thema/, sitzung/ und sitemap.xml mit (PLATTFORM.md).
+        run: node scripts/seiten.mjs
+
       # Eigenes FTP-Konto, in hPanel auf den Ordner stadtrat beschränkt: Das
       # Login beginnt dort, deshalb unten server-dir ./. Gehören die Secrets zu
       # einem anderen Konto oder liegt das Login in der Domain-Wurzel, bricht

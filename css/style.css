@@ -1807,6 +1807,20 @@ a.cat-line:hover { text-decoration: underline; }
 .back-link .icon { font-size: 18px; }
 .back-link:hover { text-decoration: underline; }
 
+/* Verweis auf die statischen Übersichten (scripts/seiten.mjs) am Fuß jeder
+   Ansicht. Leise, er ist vor allem für Suchmaschinen da. */
+.app-fuss {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px 32px;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+.app-fuss a { color: inherit; }
+@media (max-width: 600px) {
+  .app-fuss { padding: 0 16px 24px; }
+}
+
 /* -- Calendar -- */
 
 .cal-header {
