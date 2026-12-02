@@ -107,9 +107,8 @@ je Thema und Sitzung eine Leseseite:
   nicht eingearbeitet.“: Bei den jüngsten Sitzungen eines Gremiums lässt sich
   noch nicht sagen, dass nichts veröffentlicht wird.
 - **Sitemap.** Gefunden wird sie über den Sitemap-Index des Portals
-  (`moosburg-eu`, `public/sitemap.xml`). Dort muss die Zeile für
-  `https://moosburg.eu/stadtrat/sitemap.xml` stehen; Stand 30.11.2026 fehlt sie
-  noch.
+  (`moosburg-eu`, `public/sitemap.xml`). Dort steht seit 02.12.2026 die Zeile
+  für `https://moosburg.eu/stadtrat/sitemap.xml`.
 
 ## Was die serverweite `.htaccess` vorgibt
 
