@@ -330,6 +330,18 @@
         "text": "Die Verwaltung wird beauftragt, die verkehrliche Situation in der Bahnhofstraße nochmals mit der Polizei zu besprechen.",
         "sessionId": "sr_20260202",
         "voteId": "sr_20260202_07"
+      },
+      {
+        "date": "2026-10-26",
+        "type": "vote",
+        "title": "Kreuzung Thalbacher-/Bahnhofstraße: Ausbau vertagt",
+        "text": "Die Machbarkeitsstudie sieht an der Thalbacher Straße beidseitige Geh- und Radwege vor, der Vollausbau ist auf 560.000 € geschätzt. Angesichts der Haushaltssperre vertagt der Stadtrat auf Antrag von Rudolf Heinz (13:10); das Provisorium von 2021 bleibt.",
+        "sessionId": "sr_20261026",
+        "voteId": "sr_20261026_02",
+        "press": [
+          "merkur_2026-11-06_kreuzung-thalbacher",
+          "mz_2026-10-27_verkehrsprovisorium"
+        ]
       }
     ],
     "field": "mobility",
@@ -650,12 +662,26 @@
         "sessionId": "sr_20250623"
       },
       {
+        "date": "2025-11-27",
+        "type": "committee",
+        "title": "Haushaltsberatungen 2026 im Finanzausschuss",
+        "text": "In drei Sitzungen (20., 24. und 27.11.2025) geht der Hauptverwaltungs- und Finanzausschuss Verwaltungs- und Vermögenshaushalt durch und entscheidet über die Anträge zum Haushalt: Geld gibt es unter anderem für ein weiteres Lastenrad, den Begegnungsplatz an der Hodschager Straße und einen MakerSpace, keines für den Bike Park und keinen höheren Zuschuss für Moosburg Marketing.",
+        "sessionId": "hvfa_20251127",
+        "press": [
+          "mz_2025-11-21_volksfeste",
+          "mz_2025-11-25_finanzapfel"
+        ]
+      },
+      {
         "date": "2025-12-15",
         "type": "vote",
         "title": "Haushalt 2026 beschlossen",
         "text": "Der Stadtrat beschließt einstimmig die Haushaltssatzung mit Haushaltsplan für 2026.",
         "sessionId": "sr_20251215",
-        "voteId": "sr_20251215_03"
+        "voteId": "sr_20251215_03",
+        "press": [
+          "merkur_2025-12-17_haushalt"
+        ]
       },
       {
         "date": "2026-04-20",
@@ -664,6 +690,16 @@
         "text": "Der Stadtrat stellt die Jahresrechnung 2024 fest und erteilt die Entlastung. Bürgermeister Dollinger war wegen persönlicher Beteiligung nicht stimmberechtigt.",
         "sessionId": "sr_20260420",
         "voteId": "sr_20260420_09"
+      },
+      {
+        "date": "2026-10-15",
+        "type": "committee",
+        "title": "Quartalsbericht zum 30.09.2026",
+        "text": "Der Kämmerer legt dem neu besetzten Finanzausschuss den Bericht zum dritten Quartal vor, ein Beschluss ist nicht vorgesehen. Laut Moosburger Zeitung kommt die Stadt 2026 mit einem blauen Auge davon, um Kredite aber nicht herum.",
+        "sessionId": "hvfa_20261015",
+        "press": [
+          "mz_2026-10-16_schulden"
+        ]
       }
     ],
     "field": "budget",
@@ -802,7 +838,7 @@
       "mobility"
     ],
     "image": null,
-    "summary": "Am Knoten Landshuter Straße/Stadtwaldstraße wird ein Mini-Kreisverkehr geplant. Geschätzte Kosten ca. 230.000 €, Bauzeit 2–3 Monate, Realisierung frühestens Frühjahr 2028.",
+    "summary": "Am Knoten Landshuter Straße/Stadtwaldstraße wird ein Mini-Kreisverkehr geplant. Die Kosten liegen laut der letzten Hochrechnung bei rund 275.000 € brutto, Bauzeit 2–3 Monate, Realisierung frühestens Frühjahr 2028.",
     "history": [
       {
         "date": "2023-06-01",
@@ -820,6 +856,17 @@
         "press": [
           "merkur_2025-11-10_kreisverkehr",
           "mz_2025-11-10_kreisverkehr"
+        ]
+      },
+      {
+        "date": "2026-10-26",
+        "type": "committee",
+        "title": "Planung dem neuen Stadtrat vorgestellt",
+        "text": "Ohne Beschluss: Die Verwaltung stellt den neu gewählten Stadträten die Planung vor, laut der letzten Hochrechnung von 2023 rund 275.000 € brutto ohne Baunebenkosten. Das Ingenieurbüro wird mit den weiteren Leistungsphasen beauftragt.",
+        "sessionId": "sr_20261026",
+        "press": [
+          "merkur_2026-11-09_kreisverkehr",
+          "mz_2026-10-27_verkehrsprovisorium"
         ]
       }
     ],
@@ -2277,6 +2324,17 @@
         "text": "Einstimmig (19:0): Der Entwurf vom 15.09.2026 geht in die öffentliche Auslegung.",
         "sessionId": "sr_20260928",
         "voteId": "sr_20260928_02"
+      },
+      {
+        "date": "2026-11-09",
+        "type": "vote",
+        "title": "Geänderter Entwurf erneut gebilligt",
+        "text": "Einstimmig (23:0): Die Planung in der Fassung vom 22.10.2026 geht erneut in die öffentliche Auslegung und an die Behörden. Damit wird der Beschluss vom 28.09.2026 nachgebessert.",
+        "sessionId": "sr_20261109",
+        "voteId": "sr_20261109_02",
+        "press": [
+          "mz_2026-11-10_thalbacher-au"
+        ]
       }
     ]
   },
@@ -2456,6 +2514,84 @@
         "text": "Nach der Abwägung von neun Stellungnahmen beschließt der Stadtrat die Satzung in der Fassung vom 19.10.2026 (22:0); sie tritt mit der Bekanntmachung in Kraft.",
         "sessionId": "sr_20261019",
         "voteId": "sr_20261019_12"
+      }
+    ]
+  },
+  {
+    "id": "t39",
+    "title": "Wohn- und Geschäftshaus Landshuter Straße 6/8",
+    "tags": [
+      "building"
+    ],
+    "image": null,
+    "summary": "Am Rand der Altstadt soll das Lokal Zum Boban, das frühere Torbräustüberl, einem Neubau mit Wohnungen und einer Gaststätte im Erdgeschoss weichen. Der Bauausschuss verweigerte dem Vorbescheid zweimal das Einvernehmen, das Landratsamt genehmigte ihn trotzdem. Den verkleinerten Bauantrag nahm der Stadtrat im Oktober 2026 einstimmig an; die Fassade soll das Landratsamt prüfen.",
+    "field": "building",
+    "type": "vorhaben",
+    "status": "laufend",
+    "history": [
+      {
+        "date": "2025-10-06",
+        "type": "vote",
+        "title": "Vorbescheid: Einvernehmen verweigert",
+        "text": "Einstimmig (11:0): Das Maß der baulichen Nutzung fügt sich nach Ansicht des Bauausschusses nicht in die Umgebung ein.",
+        "sessionId": "bpu_20251006",
+        "voteId": "bpu_20251006_03"
+      },
+      {
+        "date": "2025-12-08",
+        "type": "vote",
+        "title": "Erneut verweigert",
+        "text": "Der Bauausschuss bleibt einstimmig dabei (8:0). Eine Klage wird geprüft.",
+        "sessionId": "bpu_20251208",
+        "voteId": "bpu_20251208_05"
+      },
+      {
+        "date": "2026-10-26",
+        "type": "vote",
+        "title": "Bauantrag: Einvernehmen erteilt",
+        "text": "Das Landratsamt hatte den Vorbescheid genehmigt, die Pläne kamen danach verkleinert zurück. Der Stadtrat erteilt das Einvernehmen einstimmig (23:0) und fordert das Landratsamt auf, die Fassadengestaltung zu prüfen. Die Zustimmung nach § 36a BauGB verweigert er ebenso einstimmig.",
+        "sessionId": "sr_20261026",
+        "voteId": "sr_20261026_03",
+        "press": [
+          "merkur_2026-11-02_landshuter-strasse"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t40",
+    "title": "Moosburg Marketing",
+    "tags": [
+      "economy"
+    ],
+    "image": null,
+    "summary": "Die Genossenschaft Moosburg Marketing eG macht das Stadtmarketing. Die Stadt benennt Vertreter für ihren Aufsichtsrat und zahlt einen jährlichen Barzuschuss, seit 2023 sind es 150.000 €.",
+    "field": "economy",
+    "type": "einrichtung",
+    "history": [
+      {
+        "date": "2020-07-20",
+        "type": "vote",
+        "title": "Vertreter für den Aufsichtsrat",
+        "text": "Der Stadtrat benennt Bürgermeister Dollinger (23:0) und Nathalie von Pressentin (16:7) für die Wahl des Aufsichtsrats. Der Vorschlag Thomas Grundner scheitert mit 11:12.",
+        "sessionId": "sr_20200720",
+        "voteId": "sr_20200720_04"
+      },
+      {
+        "date": "2022-12-12",
+        "type": "vote",
+        "title": "Zuschuss auf 150.000 € festgelegt",
+        "text": "Für 2023 legt der Stadtrat den jährlichen Barzuschuss auf 150.000 € fest (18:4). Geld für ein Werbekonzept zur Verlegung des Marktes gibt es nicht (20:3).",
+        "sessionId": "sr_20221212",
+        "voteId": "sr_20221212_05"
+      },
+      {
+        "date": "2025-11-27",
+        "type": "vote",
+        "title": "Kein höherer Zuschuss",
+        "text": "Der Finanzausschuss lehnt es in den Haushaltsberatungen ab, den Zuschuss von 150.000 € auf 160.000 € zu erhöhen (1:11).",
+        "sessionId": "hvfa_20251127",
+        "voteId": "hvfa_20251127_04"
       }
     ]
   }

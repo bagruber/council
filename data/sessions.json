@@ -1157,6 +1157,7 @@
       {
         "number": "9",
         "title": "Moosburg Marketing eG - Beschluss über die Benennung von 2 Vertretern der Stadt Moosburg für den Aufsichtsrat",
+        "topicId": "t40",
         "voteIds": [
           "sr_20200720_04",
           "sr_20200720_05",
@@ -7108,6 +7109,7 @@
       {
         "number": "6.1.1",
         "title": "Antrag auf Einstellen von Haushaltsmitteln als Zuschuss für Moosburg Marketing für Werbemaßnahmen Verlegung Wochenmarkt (Antrag Freie Wähler)",
+        "topicId": "t40",
         "voteIds": [
           "sr_20221212_04"
         ]
@@ -7115,6 +7117,7 @@
       {
         "number": "6.1.2",
         "title": "Moosburg Marketing - Antrag auf Erhöhung des Zuschusses",
+        "topicId": "t40",
         "voteIds": [
           "sr_20221212_05"
         ]
@@ -13384,6 +13387,7 @@
       {
         "number": "4.2",
         "title": "Vorbescheid MFH Landshuter Str. 6/8",
+        "topicId": "t39",
         "voteIds": [
           "bpu_20251006_03"
         ]
@@ -13680,27 +13684,334 @@
     "id": "hvfa_20251120",
     "date": "2025-11-20",
     "type": "hvfa",
-    "niederschrift": "keine",
+    "niederschrift": "vollständig",
+    "veroeffentlicht": "2026-12-01",
+    "veroeffentlichtQuelle": "pdf",
     "genehmigt": "2026-01-12",
     "start": "19:06",
-    "end": "22:09"
+    "end": "22:09",
+    "title": "3. Sitzung Hauptverwaltungs- und Finanzausschuss – November 2025",
+    "absent": [
+      "gruber",
+      "grundner"
+    ],
+    "partial": [
+      {
+        "member": "weber",
+        "from": "19:07"
+      }
+    ],
+    "notes": [
+      "Als Stellvertreter führt die Niederschrift Beibl, Karin Linz und Marcus. Vertreten haben sie niemanden: Ihre Fraktionen waren vollständig da, und jeder Beschluss hat zehn Stimmen, so viele Ausschussmitglieder waren anwesend."
+    ],
+    "agenda": [
+      {
+        "number": "1",
+        "title": "Mitteilungen des Ersten Bürgermeisters",
+        "type": "formal"
+      },
+      {
+        "number": "2",
+        "title": "Bürgerfragen gem. § 27 Abs. 2 GeschO/StR",
+        "type": "formal"
+      },
+      {
+        "number": "3",
+        "title": "Finanzbericht zum 15.11.2025",
+        "type": "discussion"
+      },
+      {
+        "number": "4",
+        "title": "Haushaltberatungen 2026"
+      },
+      {
+        "number": "4.1",
+        "title": "Vorstellung des Verwaltungshaushaltes 2026",
+        "type": "discussion",
+        "press": [
+          "mz_2025-11-21_volksfeste"
+        ]
+      },
+      {
+        "number": "4.2",
+        "title": "Vorstellung des Vermögenshaushaltes 2026",
+        "type": "discussion"
+      },
+      {
+        "number": "4.3",
+        "title": "Vorstellung der Finanzplanung 2025 bis 2029",
+        "type": "discussion"
+      },
+      {
+        "number": "4.4",
+        "title": "Anträge zum Haushalt 2026"
+      },
+      {
+        "number": "4.4.1",
+        "title": "Ausweisung der Stadtbücherei als \"Stillfreundlicher Ort\" (Antrag StRin Beibl, Bündnis90/Die Grünen)",
+        "voteIds": [
+          "hvfa_20251120_01"
+        ]
+      },
+      {
+        "number": "4.4.2",
+        "title": "Zuschussanträge Kath. Kreisbildungswerk Freising e. V.",
+        "voteIds": [
+          "hvfa_20251120_02"
+        ]
+      },
+      {
+        "number": "4.4.3",
+        "title": "Erhöhung des städtischen Zuschusses an den Seniorenbeirat auf jährlich 2.500 € (Antrag Seniorenbeirat und Seniorenreferentin)",
+        "voteIds": [
+          "hvfa_20251120_03"
+        ]
+      },
+      {
+        "number": "5",
+        "title": "Anfragen",
+        "type": "formal"
+      }
+    ]
   },
   {
     "id": "hvfa_20251124",
     "date": "2025-11-24",
     "type": "hvfa",
-    "niederschrift": "keine",
+    "niederschrift": "vollständig",
+    "veroeffentlicht": "2026-12-01",
+    "veroeffentlichtQuelle": "pdf",
     "start": "19:03",
-    "end": "22:20"
+    "end": "22:20",
+    "title": "4. Sitzung Hauptverwaltungs- und Finanzausschuss – November 2025",
+    "absent": [
+      "stanglmaier",
+      "grundner",
+      "von_pressentin",
+      "welter"
+    ],
+    "partial": [
+      {
+        "member": "weber",
+        "from": "19:05"
+      }
+    ],
+    "substitutes": [
+      {
+        "member": "von_pressentin",
+        "substitute": "beibl"
+      },
+      {
+        "member": "grundner",
+        "substitute": "reif"
+      }
+    ],
+    "notes": [
+      "Als Stellvertreter führt die Niederschrift Beibl, Marcus und Reif, ohne zu sagen, wen sie vertraten. Reif saß für Grundner, den einzigen fehlenden Freien Wähler, Beibl für von Pressentin, wie es die Niederschrift drei Tage später ausdrücklich vermerkt. Marcus stimmte nicht mit."
+    ],
+    "agenda": [
+      {
+        "number": "1",
+        "title": "Mitteilungen des Ersten Bürgermeisters",
+        "type": "formal"
+      },
+      {
+        "number": "2",
+        "title": "Bürgerfragen gem. § 27 Abs. 2 GeschO/StR",
+        "type": "formal"
+      },
+      {
+        "number": "3",
+        "title": "Umbau Archiv im Feyerabendhaus mit Erweiterung einer neuen Anlage",
+        "voteIds": [
+          "hvfa_20251124_01"
+        ],
+        "press": [
+          "mz_2025-11-25_finanzapfel"
+        ]
+      },
+      {
+        "number": "4",
+        "title": "Fortsetzung der Tagesordnung vom 20.11.2025"
+      },
+      {
+        "number": "4.1",
+        "title": "Vorstellung des Verwaltungshaushaltes 2026",
+        "type": "discussion"
+      },
+      {
+        "number": "4.2",
+        "title": "Vorstellung des Vermögenshaushaltes 2026",
+        "type": "discussion"
+      },
+      {
+        "number": "4.3",
+        "title": "Vorstellung der Finanzplanung 2025 bis 2029",
+        "type": "discussion"
+      },
+      {
+        "number": "4.4",
+        "title": "Anträge zum Haushalt 2026"
+      },
+      {
+        "number": "4.4.1",
+        "title": "Antrag der Fahrschulen auf Nutzung der Nebenfahrbahn der St 2350 zur Motorradausbildung",
+        "voteIds": [
+          "hvfa_20251124_02"
+        ]
+      },
+      {
+        "number": "4.4.2",
+        "title": "Wiederherstellung und Erweiterung des Begegnungsplatzes an der Hodschager Straße (Antrag StRin Beibl, Bündnis 90/Die Grünen)",
+        "voteIds": [
+          "hvfa_20251124_03"
+        ],
+        "press": [
+          "mz_2025-11-25_finanzapfel"
+        ]
+      },
+      {
+        "number": "4.4.3",
+        "title": "Antrag auf Reaktivierung des Bike Parks an der Alten Thalbacher Straße (Antrag StRin Beibl, Bündnis 90/Die Grünen)",
+        "voteIds": [
+          "hvfa_20251124_04",
+          "hvfa_20251124_05"
+        ],
+        "press": [
+          "mz_2025-11-25_finanzapfel"
+        ]
+      },
+      {
+        "number": "5",
+        "title": "Anfragen",
+        "type": "formal"
+      }
+    ]
   },
   {
     "id": "hvfa_20251127",
     "date": "2025-11-27",
     "type": "hvfa",
-    "niederschrift": "keine",
+    "niederschrift": "vollständig",
+    "veroeffentlicht": "2026-12-01",
+    "veroeffentlichtQuelle": "pdf",
     "genehmigt": "2026-01-12",
     "start": "18:00",
-    "end": "22:20"
+    "end": "22:20",
+    "title": "5. Sitzung Hauptverwaltungs- und Finanzausschuss – November 2025",
+    "absent": [
+      "grundner",
+      "von_pressentin"
+    ],
+    "substitutes": [
+      {
+        "member": "von_pressentin",
+        "substitute": "beibl"
+      },
+      {
+        "member": "grundner",
+        "substitute": "reif"
+      }
+    ],
+    "agenda": [
+      {
+        "number": "1",
+        "title": "Mitteilungen des Ersten Bürgermeisters",
+        "type": "formal"
+      },
+      {
+        "number": "2",
+        "title": "Bürgerfragen gem. § 27 Abs. 2 GeschO/StR",
+        "type": "formal"
+      },
+      {
+        "number": "3",
+        "title": "Bericht zum aktuellen Stand der Haushaltsberatungen und ggf. Fragen an die Verwaltung",
+        "type": "discussion"
+      },
+      {
+        "number": "3.1",
+        "title": "Antrag zur Erweiterung des (Leih)-Lastenradangebots der Stadt Moosburg (Antrag StR Strobl u. a.)",
+        "voteIds": [
+          "hvfa_20251127_01",
+          "hvfa_20251127_02"
+        ],
+        "press": [
+          "merkur_2025-11-13_lastenrad"
+        ]
+      },
+      {
+        "number": "4",
+        "title": "Vorstellung des Wirtschaftsplanes der Kläranlage Moosburg GmbH",
+        "voteIds": [
+          "hvfa_20251127_03"
+        ]
+      },
+      {
+        "number": "5",
+        "title": "Vorstellung der Jahresplanung 2026 Moosburg Marketing",
+        "topicId": "t40",
+        "voteIds": [
+          "hvfa_20251127_04"
+        ]
+      },
+      {
+        "number": "6",
+        "title": "Anschaffungen der Feuerwehren Moosburg, Thonstetten und Pfrombach-Aich",
+        "type": "discussion"
+      },
+      {
+        "number": "7",
+        "title": "Fortsetzung der Tagesordnungen vom 20.11.2025 und 24.11.2025 - Haushaltsberatung"
+      },
+      {
+        "number": "7.1",
+        "title": "Fortsetzung Verwaltungs- und Vermögenshaushalt - ggf. Fragen an die Verwaltung",
+        "type": "discussion"
+      },
+      {
+        "number": "7.2",
+        "title": "Anträge zum Haushalt 2026"
+      },
+      {
+        "number": "7.2.1",
+        "title": "Antrag des Jugendparlamentes Moosburg auf Erhöhung des jährlichen Zuschusses",
+        "voteIds": [
+          "hvfa_20251127_05"
+        ]
+      },
+      {
+        "number": "7.2.2",
+        "title": "Antrag Freie Wähler, Verlegung des Christkindlmarktes 2026 auf den Plan",
+        "voteIds": [
+          "hvfa_20251127_06"
+        ],
+        "press": [
+          "merkur_2025-11-27_christkindlmarkt",
+          "mz_2025-12-17_christkindlmarkt",
+          "merkur_2025-12-23_christkindlmarkt-umfrage"
+        ]
+      },
+      {
+        "number": "7.2.3",
+        "title": "Antrag des BRK Kreisverbandes auf Bezuschussung eines Notstromaggregates",
+        "voteIds": [
+          "hvfa_20251127_07"
+        ]
+      },
+      {
+        "number": "7.2.4",
+        "title": "Antrag StR Gruber - Aufbau und Anschubfinanzierung eines städtischen MakerSpace",
+        "voteIds": [
+          "hvfa_20251127_08"
+        ]
+      },
+      {
+        "number": "8",
+        "title": "Anfragen",
+        "type": "formal"
+      }
+    ]
   },
   {
     "id": "sr_20251201",
@@ -13891,6 +14202,7 @@
       {
         "number": "4.4",
         "title": "Ablehnung MFH Landshuter Str. 6/8 (Vorbescheid)",
+        "topicId": "t39",
         "voteIds": [
           "bpu_20251208_05"
         ]
@@ -13965,6 +14277,9 @@
         "topicId": "t7",
         "voteIds": [
           "sr_20251215_03"
+        ],
+        "press": [
+          "merkur_2025-12-17_haushalt"
         ]
       },
       {
@@ -15387,6 +15702,7 @@
     "niederschrift": "vollständig",
     "veroeffentlicht": "2026-10-30",
     "veroeffentlichtQuelle": "ris",
+    "genehmigt": "2026-10-26",
     "start": "19:00",
     "location": "Sitzungssaal des Feyerabendhauses, Stadtplatz 14",
     "title": "13. Stadtratssitzung – September 2026",
@@ -15486,6 +15802,7 @@
     "niederschrift": "vollständig",
     "veroeffentlicht": "2026-11-11",
     "veroeffentlichtQuelle": "pdf",
+    "genehmigt": "2026-11-09",
     "start": "19:00",
     "location": "Sitzungssaal des Feyerabendhauses, Stadtplatz 14",
     "title": "3. Sitzung Bau-, Planungs- und Umweltausschuss – Oktober 2026",
@@ -15601,12 +15918,61 @@
     ]
   },
   {
+    "id": "hvfa_20261015",
+    "date": "2026-10-15",
+    "type": "hvfa",
+    "niederschrift": "vollständig",
+    "veroeffentlicht": "2026-12-01",
+    "veroeffentlichtQuelle": "pdf",
+    "start": "18:00",
+    "end": "18:30",
+    "location": "Sitzungssaal des Feyerabendhauses, Stadtplatz 14",
+    "title": "1. Sitzung Hauptverwaltungs- und Finanzausschuss – Oktober 2026",
+    "absent": [
+      "grundner",
+      "heinz"
+    ],
+    "substitutes": [
+      {
+        "member": "heinz",
+        "substitute": "schweiger"
+      }
+    ],
+    "agenda": [
+      {
+        "number": "1",
+        "title": "Mitteilungen des Ersten Bürgermeisters",
+        "type": "formal"
+      },
+      {
+        "number": "2",
+        "title": "Bürgerfragen gem. § 27 Abs. 2 GeschO/StR",
+        "type": "formal"
+      },
+      {
+        "number": "3",
+        "title": "Quartalsbericht zum 30.09.2026 - Haushalt 2026",
+        "type": "discussion",
+        "topicId": "t7",
+        "press": [
+          "mz_2026-10-16_schulden"
+        ]
+      },
+      {
+        "number": "4",
+        "title": "Anfragen",
+        "type": "formal"
+      }
+    ]
+  },
+  {
     "id": "sr_20261019",
     "date": "2026-10-19",
     "type": "stadtrat",
     "niederschrift": "vollständig",
     "veroeffentlicht": "2026-11-17",
     "veroeffentlichtQuelle": "pdf",
+    "genehmigt": "2026-11-09",
     "start": "19:00",
     "location": "Sitzungssaal des Feyerabendhauses, Stadtplatz 14",
     "title": "14. Stadtratssitzung – Oktober 2026",
@@ -15749,17 +16115,149 @@
     "id": "sr_20261026",
     "date": "2026-10-26",
     "type": "stadtrat",
-    "niederschrift": "keine",
+    "niederschrift": "vollständig",
+    "veroeffentlicht": "2026-12-01",
+    "veroeffentlichtQuelle": "pdf",
     "start": "19:00",
-    "location": "Sitzungssaal des Feyerabendhauses, Stadtplatz 14"
+    "location": "Sitzungssaal des Feyerabendhauses, Stadtplatz 14",
+    "title": "15. Stadtratssitzung – Oktober 2026",
+    "absent": [
+      "stanglmaier",
+      "schweiger"
+    ],
+    "partial": [
+      {
+        "member": "hadersdorfer",
+        "to": "20:30",
+        "note": "Alle Beschlüsse mit 23 Stimmen, also vor seinem Gehen."
+      }
+    ],
+    "agenda": [
+      {
+        "number": "1",
+        "title": "Mitteilungen des Ersten Bürgermeisters",
+        "type": "formal"
+      },
+      {
+        "number": "2",
+        "title": "Bürgerfragen gem. § 27 Abs. 2 GeschO/StR",
+        "type": "formal"
+      },
+      {
+        "number": "3",
+        "title": "Genehmigung der öffentlichen Niederschriften (StR 28.09.2026)",
+        "voteIds": [
+          "sr_20261026_01"
+        ]
+      },
+      {
+        "number": "4",
+        "title": "Änderung der Verkehrsführung an der Thalbacher Straße/Bahnhofstraße - Beschluss über weiteres Vorgehen",
+        "topicId": "t4",
+        "voteIds": [
+          "sr_20261026_02"
+        ],
+        "press": [
+          "mz_2026-10-27_verkehrsprovisorium",
+          "merkur_2026-11-06_kreuzung-thalbacher"
+        ]
+      },
+      {
+        "number": "5",
+        "title": "Kleiner Kreisverkehr Landshuter Straße/Stadtwaldstraße - Beschluss Stadtrat vom 10.11.2025 - erneute Beschlussfassung über weiteres Vorgehen",
+        "type": "discussion",
+        "topicId": "t9",
+        "press": [
+          "mz_2026-10-27_verkehrsprovisorium",
+          "merkur_2026-11-09_kreisverkehr"
+        ]
+      },
+      {
+        "number": "6",
+        "title": "Baugesuche und Anträge"
+      },
+      {
+        "number": "6.1",
+        "title": "Neubau eines Mehrfamilienhauses mit Gewerbeeinheit und Stellplätzen, Landshuter Str. 6",
+        "topicId": "t39",
+        "voteIds": [
+          "sr_20261026_03",
+          "sr_20261026_04"
+        ],
+        "press": [
+          "merkur_2026-11-02_landshuter-strasse"
+        ]
+      },
+      {
+        "number": "7",
+        "title": "Städtebauliche Sanierungen - vorbereitende Untersuchungen der Stadt Erding - Beteiligung der Stadt Moosburg a.d. Isar",
+        "voteIds": [
+          "sr_20261026_05"
+        ]
+      },
+      {
+        "number": "8",
+        "title": "Planfeststellungsverfahren Bauvorhaben Netzergänzende Maßnahme NeM08 Begegnungsabschnitt St. Koloman-Aufhausen - Beteiligung der Stadt",
+        "voteIds": [
+          "sr_20261026_06"
+        ]
+      },
+      {
+        "number": "9",
+        "title": "Anfragen",
+        "type": "formal"
+      }
+    ]
   },
   {
     "id": "sr_20261109",
     "date": "2026-11-09",
     "type": "stadtrat",
-    "niederschrift": "keine",
+    "niederschrift": "vollständig",
+    "veroeffentlicht": "2026-12-01",
+    "veroeffentlichtQuelle": "pdf",
     "start": "19:00",
-    "location": "Sitzungssaal des Feyerabendhauses, Stadtplatz 14"
+    "location": "Sitzungssaal des Feyerabendhauses, Stadtplatz 14",
+    "title": "16. Stadtratssitzung – November 2026",
+    "absent": [
+      "beibl",
+      "marschoun"
+    ],
+    "agenda": [
+      {
+        "number": "1",
+        "title": "Mitteilungen des Ersten Bürgermeisters",
+        "type": "formal"
+      },
+      {
+        "number": "2",
+        "title": "Bürgerfragen gem. § 27 Abs. 2 GeschO/StR",
+        "type": "formal"
+      },
+      {
+        "number": "3",
+        "title": "Genehmigung der öffentlichen Niederschriften (BA 05.10.2026, StR 19.10.2026)",
+        "voteIds": [
+          "sr_20261109_01"
+        ]
+      },
+      {
+        "number": "4",
+        "title": "Bebauungsplan Nr. 3 \"Thalbacher Au Südost\" 2. Änderung - erneuter Billigungsbeschluss aufgrund Änderung der Planung",
+        "topicId": "t36",
+        "voteIds": [
+          "sr_20261109_02"
+        ],
+        "press": [
+          "mz_2026-11-10_thalbacher-au"
+        ]
+      },
+      {
+        "number": "5",
+        "title": "Anfragen",
+        "type": "formal"
+      }
+    ]
   },
   {
     "id": "hvfa_20261119",

@@ -223,6 +223,7 @@ Rules:
 
 - Use a Python helper script (under `scripts/`) when bulk-integrating, especially if more than a handful of votes are involved. Pattern: load JSONs → modify dicts → save.
 - **Always validate** that named-vote arrays sum to expected (25/12/8 depending on body/period).
+- **Wo sich die Niederschrift vermutlich irrt** (Stimmenzahl passt nicht zur Anwesenheit, Widerspruch zur Mitschrift, Druckfehler, leere Zeiten): als Zeile nach `quellen/knowledge/niederschrift-verdachtsfaelle.md`. Das ist die eine Liste für die Nachfrage bei der Schriftführung; im Bestand bleibt die Niederschrift, bis Benedict anders entscheidet.
 - For brand-new members not yet in `members.json` (e.g. surprise nachgerückte Person): pause and ask the user before adding — der Eintrag braucht `mandates` und `succeeds`, siehe `/member-update`.
 
 ### 9. Commit

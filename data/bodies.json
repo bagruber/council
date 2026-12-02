@@ -1182,13 +1182,15 @@
             ]
           },
           {
-            "member": "grundner"
+            "member": "grundner",
+            "sub": "reif"
           },
           {
             "member": "heinz"
           },
           {
-            "member": "von_pressentin"
+            "member": "von_pressentin",
+            "sub": "beibl"
           }
         ]
       },
